@@ -1,12 +1,11 @@
 import { useRef, useState } from 'react';
-import type { FC, ReactNode, MouseEvent } from 'react';
 
 interface SpotlightCardProps {
   children: React.ReactNode;
   className?: string;
 }
 
-export const SpotlightCard: React.FC<SpotlightCardProps> = ({ children, className = '' }) => {
+export const SpotlightCard = ({ children, className = '' }: SpotlightCardProps) => {
   const divRef = useRef<HTMLDivElement>(null);
   const [position, setPosition] = useState({ x: 0, y: 0 });
   const [opacity, setOpacity] = useState(0);
